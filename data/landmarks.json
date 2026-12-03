@@ -1,0 +1,13 @@
+[
+  {"name":"Rockfort","kind":"Ucchi Pillayar Temple","point":[78.697056,10.828528],"network":"state"},
+  {"name":"Main Guard Gate","kind":"Traffic intersection","point":[78.6933,10.8278],"network":"state"},
+  {"name":"Thillai Nagar","kind":"Neighbourhood","point":[78.68312,10.82340],"network":"local","area":"thillai"},
+  {"name":"Beema Nagar","kind":"Neighbourhood · urban health centre","point":[78.69056,10.8076381],"network":"state"},
+  {"name":"KK Nagar","kind":"Neighbourhood","point":[78.6910536,10.7563809],"network":"state"},
+  {"name":"Anna Nagar Link Road","kind":"Named road","point":[78.6887174,10.8170405],"network":"state"},
+  {"name":"Karumandapam","kind":"Neighbourhood","point":[78.6673461,10.7893891],"network":"state"},
+  {"name":"St. Joseph’s College","kind":"College campus","point":[78.6913783,10.8284405],"network":"state"},
+  {"name":"Bishop Heber College","kind":"College campus","point":[78.6733467,10.8156761],"network":"state"},
+  {"name":"National College","kind":"College campus","point":[78.6732755,10.7908954],"network":"state"},
+  {"name":"Holy Cross College","kind":"College campus","point":[78.6915762,10.8244471],"network":"state"}
+]
